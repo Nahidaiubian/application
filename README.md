@@ -1,1 +1,2 @@
-# application
+# Story of developer B
+
